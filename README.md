@@ -1,6 +1,6 @@
-# DigiBoard Network & Advertising landing page
+# Vista Sign Network (VSN) landing page
 
-A one-page, no-build static site for recruiting local advertisers onto restaurant screens in Reno, Sparks and Northern Nevada. The site uses the name DigiBoard Network & Advertising (shortened to DigiBoard in headings and the page title).
+A one-page, no-build static site for recruiting local advertisers onto restaurant screens in Reno, Sparks and Northern Nevada. The site uses the name Vista Sign Network (shortened to VSN). Brand colors: navy #14213D, sunset #F46A1F, teal #2A9D8F, cream #FFF1E6. Fonts: Space Grotesk (headings) and Inter (body), loaded from Google Fonts.
 
 ## Files
 
@@ -27,11 +27,14 @@ Use find and replace across the project.
 | --- | --- |
 | `YOUR-DOMAIN.com` | your real domain (appears in `index.html`, `robots.txt`, `sitemap.xml`) |
 | `hello@YOUR-DOMAIN.com` | the inbox that should receive questions |
-| `YOUR_FORM_ID` | your Formspree form ID (see below) |
+| `YOUR_FORM_ID` | your Formspree form ID for advertiser applications (see below) |
+| `YOUR_HOST_FORM_ID` | a second Formspree form ID for free screen applications |
 
-## Make the application form work
+## Make the application forms work
 
-The form posts to [Formspree](https://formspree.io). Create a free form, copy the ID from its URL (`https://formspree.io/f/abcdwxyz`), and replace `YOUR_FORM_ID`. Applications then arrive by email. Until you do this, the form falls back to opening an email draft, so no application is lost during testing.
+The page has two forms: "Apply to Advertise" (advertisers) and "Apply for a Free Screen" (locations that want to host a screen). Make two Formspree forms so the two kinds of application arrive separately, or use the same ID in both places.
+
+The form posts to [Formspree](https://formspree.io). Create a free form, copy the ID from its URL (`https://formspree.io/f/abcdwxyz`), and replace `YOUR_FORM_ID` (and `YOUR_HOST_FORM_ID`). Applications then arrive by email. Until you do this, the form falls back to opening an email draft, so no application is lost during testing.
 
 Each application includes business name, contact details, website, area, the spot they want and an optional monthly budget range. The budget field is there so you can see what people say they would pay while you test pricing.
 
