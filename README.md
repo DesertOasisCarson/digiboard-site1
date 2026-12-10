@@ -19,24 +19,18 @@ A one-page, no-build static site for recruiting local advertisers onto restauran
 3. Framework preset: **Other**. Leave build command and output directory empty. Deploy.
 4. Add your domain under Project > Settings > Domains.
 
-## Before you launch: replace these placeholders
+## Domain and email
 
-Use find and replace across the project.
+- Live domain: `https://vistasignnetwork.com/` (used in `index.html`, `robots.txt` and `sitemap.xml`).
+- Contact email shown on the page: `vistasignnetwork@gmail.com`.
 
-| Find | Replace with |
-| --- | --- |
-| `YOUR-DOMAIN.com` | your real domain (appears in `index.html`, `robots.txt`, `sitemap.xml`) |
-| `hello@YOUR-DOMAIN.com` | the inbox that should receive questions |
-| `YOUR_FORM_ID` | your Formspree form ID for advertiser applications (see below) |
-| `YOUR_HOST_FORM_ID` | a second Formspree form ID for free screen applications |
+## How the forms work
 
-## Make the application forms work
+Both forms ("Get a quote" for advertisers and "Apply for a Free Screen" for venues) send through [FormSubmit](https://formsubmit.co) to `vistasignnetwork@gmail.com`. There is no account or form ID. The email subject tells you which form it came from: "New VSN quote request" or "New VSN free screen application". Replying to the email replies to the person who filled in the form.
 
-The page has two forms: "Apply to Advertise" (advertisers) and "Apply for a Free Screen" (locations that want to host a screen). Make two Formspree forms so the two kinds of application arrive separately, or use the same ID in both places.
+One-time activation: the first time a form is submitted from the live site, FormSubmit sends an "Activate Form" email to the Gmail inbox. Click it, then submit a test again. That test (and every one after) arrives as an email. Check the Spam and Promotions tabs if you do not see it.
 
-The form posts to [Formspree](https://formspree.io). Create a free form, copy the ID from its URL (`https://formspree.io/f/abcdwxyz`), and replace `YOUR_FORM_ID` (and `YOUR_HOST_FORM_ID`). Applications then arrive by email. Until you do this, the form falls back to opening an email draft, so no application is lost during testing.
-
-Each application includes business name, contact details, website, area, the spot they want and an optional monthly budget range. The budget field is there so you can see what people say they would pay while you test pricing.
+Optional: after activation FormSubmit emails you a random string. Replace `vistasignnetwork@gmail.com` in both form `action` attributes with that string to keep the address away from spam bots.
 
 ## Edit pricing
 
